@@ -251,8 +251,7 @@ export default function App() {
         />
 
         <footer className="mt-auto pt-2 text-center text-[0.66rem] uppercase tracking-[0.2em] text-base-content/40">
-          Rock Paper Scissors · {moves.length} moves · everything runs in your browser · nothing is
-          stored
+          Rock Paper Scissors
         </footer>
       </main>
 
